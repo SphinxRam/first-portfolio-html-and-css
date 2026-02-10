@@ -1,2 +1,30 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+
+# VS Code
+.vscode/
+
+# Build / cache
+dist/
+.cache/
+/.sass-cache/
+
+# IDE
+.idea/
+
+# Archives
+*.zip
+*.tar.gz
+
 .idea
 .DS_Store
